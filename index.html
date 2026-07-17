@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranjith V — Cyber Security Student & Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Ranjith V, a final-year B.Tech Cyber Security student from Tamil Nadu, India. Explore projects in security tooling, machine learning threat detection, and more.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ranjith V — Cyber Security Portfolio">
+  <meta property="og:description" content="Final-year Cyber Security student building practical security tools. Open to internships and entry-level roles.">
+  <meta property="og:image" content="profile.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon - RV monogram -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%2310141C'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='26' fill='%23E8A33D'>RV</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="sections.css">
+</head>
+<body>
+
+  <!-- CRT Screen Filter & Grid Spotlight -->
+  <div class="crt-overlay"></div>
+  <div class="grid-bg"></div>
+  <div class="spotlight" id="spotlight"></div>
+
+  <!-- Custom dual-element cursor -->
+  <div class="cursor-ring" id="cursorRing" data-label=""></div>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">~/ranjith-v</a>
+    <div class="nav-links">
+      <a href="#about">./about</a>
+      <a href="#education">./education</a>
+      <a href="#projects">./projects</a>
+      <a href="#skills">./skills</a>
+      <a href="#certifications">./certifications</a>
+      <a href="#contact">./contact</a>
+    </div>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">☽</button>
+      <a href="mailto:ranjkavi05@gmail.com" class="hire-btn">hire_me</a>
+      <div class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile nav -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about">./about</a>
+    <a href="#education">./education</a>
+    <a href="#projects">./projects</a>
+    <a href="#skills">./skills</a>
+    <a href="#certifications">./certifications</a>
+    <a href="#contact">./contact</a>
+    <a href="mailto:ranjkavi05@gmail.com" class="hire-btn" style="margin-top:16px;text-align:center;">hire_me</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="hero-eyebrow">
+            <span class="pulse-dot"></span>
+            open to internships &amp; entry-level roles
+          </div>
+          <h1 class="hero-name" id="heroName"></h1>
+          <p class="hero-tagline">Final-year Cyber Security student who builds practical tools around networking, Linux, and secure systems — and is looking for a team to put that into practice.</p>
+          <div class="hero-meta">
+            <span>Pudukkottai, Tamil Nadu</span>
+            <span>B.Tech Cyber Security · 2023–2027</span>
+            <span>CGPA 8.15</span>
+          </div>
+          <div class="hero-btns">
+            <a href="resume.pdf" download class="btn-primary">↓ Download resume</a>
+            <a href="#contact" class="btn-outline">Get in touch →</a>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="id-badge">
+            <div class="badge-header">
+              <span class="badge-label">candidate id</span>
+              <span class="badge-status"><span class="badge-status-dot"></span> verified</span>
+            </div>
+            <div class="badge-photo-wrap">
+              <img src="profile.jpg" alt="Ranjith V — portrait photo" loading="eager">
+              <div class="scan-line"></div>
+            </div>
+            <div class="badge-footer">
+              <div>
+                <div class="badge-footer-name">Ranjith V</div>
+                <div class="badge-footer-sub">Cyber Security · Final Year</div>
+              </div>
+              <div class="badge-footer-code">RV-2027 / TN-IN</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="terminal-header-line">[system://run -sec <span class="section-number">01</span>]</div>
+        <h2 class="section-title">./about.sh</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a cyber security student with a solid grounding in networking, Linux, and programming fundamentals. Rather than relying purely on theory, I've focused on building small, working security tools — password strength checkers, threat-detection experiments, and dashboard prototypes that solve real problems. I'm now looking for an entry-level role where I can apply what I've learned, grow alongside experienced engineers, and continue building things that matter.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="8.15" data-decimals="2">0</div>
+            <div class="stat-label">CGPA</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="2027" data-decimals="0">0</div>
+            <div class="stat-label">Graduating</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="2" data-decimals="0">0</div>
+            <div class="stat-label">Projects shipped</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-number" data-target="2" data-decimals="0">0</div>
+            <div class="stat-label">Languages spoken</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header">
+        <div class="terminal-header-line">[system://run -sec <span class="section-number">02</span>]</div>
+        <h2 class="section-title">./education.log</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2023–2027</div>
+          <div class="timeline-school">Dhanalakshmi Srinivasan University</div>
+          <div class="timeline-detail">B.Tech, Cyber Security — CGPA 8.15</div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2022–2023</div>
+          <div class="timeline-school">Ramanathan Chettiar Higher Secondary School</div>
+          <div class="timeline-detail">HSC — 82%</div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2020–2021</div>
+          <div class="timeline-school">Ramanathan Chettiar Higher Secondary School</div>
+          <div class="timeline-detail">SSLC — Passed</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="terminal-header-line">[system://run -sec <span class="section-number">03</span>]</div>
+        <h2 class="section-title">./projects.db</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal" data-modal="modal1" data-cursor-label="[ACCESS]">
+          <div class="project-label">PROJECT_01 · security tooling</div>
+          <h3 class="project-title">Cyber security dashboard for password strength &amp; URL safety</h3>
+          <p class="project-desc">A dashboard that checks how strong a password is and whether a URL looks safe to visit, with two-factor authentication built in to protect the account itself.</p>
+          <div class="project-tags">
+            <span class="project-tag">2FA</span>
+            <span class="project-tag">web security</span>
+            <span class="project-tag">python</span>
+          </div>
+          <div class="project-actions">
+            <a href="#" class="btn-ghost" target="_blank" rel="noopener">⧉ view code</a>
+          </div>
+        </div>
+        <div class="project-card reveal" data-modal="modal2" data-cursor-label="[ACCESS]">
+          <div class="project-label">PROJECT_02 · applied ML</div>
+          <h3 class="project-title">Secure communication using machine learning to detect threats</h3>
+          <p class="project-desc">Explores how a machine learning model can flag suspicious activity in a communication channel, aimed at catching threats before they reach the end user.</p>
+          <div class="project-tags">
+            <span class="project-tag">machine learning</span>
+            <span class="project-tag">threat detection</span>
+            <span class="project-tag">python</span>
+          </div>
+          <div class="project-actions">
+            <a href="#" class="btn-ghost" target="_blank" rel="noopener">⧉ view code</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modals -->
+  <div class="modal-overlay" id="modal1">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="project-label">PROJECT_01 · security tooling</div>
+      <h3 class="modal-title">Cyber security dashboard for password strength &amp; URL safety</h3>
+      <div class="modal-section"><h4>Problem</h4><p>Placeholder — describe the problem this project solves.</p></div>
+      <div class="modal-section"><h4>Approach</h4><p>Placeholder — describe your technical approach and architecture.</p></div>
+      <div class="modal-section"><h4>What I'd improve next</h4><p>Placeholder — describe future improvements and lessons learned.</p></div>
+    </div>
+  </div>
+  <div class="modal-overlay" id="modal2">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="project-label">PROJECT_02 · applied ML</div>
+      <h3 class="modal-title">Secure communication using machine learning to detect threats</h3>
+      <div class="modal-section"><h4>Problem</h4><p>Placeholder — describe the problem this project solves.</p></div>
+      <div class="modal-section"><h4>Approach</h4><p>Placeholder — describe your technical approach and architecture.</p></div>
+      <div class="modal-section"><h4>What I'd improve next</h4><p>Placeholder — describe future improvements and lessons learned.</p></div>
+    </div>
+  </div>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="terminal-header-line">[system://run -sec <span class="section-number">04</span>]</div>
+        <h2 class="section-title">./skills.bin</h2>
+      </div>
+      <div class="filter-pills">
+        <button class="filter-pill active" data-filter="all">All</button>
+        <button class="filter-pill" data-filter="security">Security</button>
+        <button class="filter-pill" data-filter="programming">Programming</button>
+        <button class="filter-pill" data-filter="tools">Tools</button>
+      </div>
+      <div class="skills-columns">
+        <div class="skill-group" data-category="security">
+          <h3>Security &amp; Systems</h3>
+          <div class="skill-item" data-category="security">Networking fundamentals</div>
+          <div class="skill-item" data-category="security">Linux fundamentals</div>
+          <div class="skill-item" data-category="security">Linux shell scripting (basic)</div>
+        </div>
+        <div class="skill-group" data-category="programming">
+          <h3>Programming</h3>
+          <div class="skill-item" data-category="programming">Python (basic)</div>
+          <div class="skill-item" data-category="programming">Java (basic)</div>
+        </div>
+        <div class="skill-group" data-category="tools">
+          <h3>Tools</h3>
+          <div class="skill-item" data-category="tools">Adobe Photoshop</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <div class="terminal-header-line">[system://run -sec <span class="section-number">05</span>]</div>
+        <h2 class="section-title">./certifications.dat</h2>
+      </div>
+      <div class="certs-wrapper">
+        <div class="certs-scroll" id="certsScroll">
+          <div class="cert-card" data-cursor-label="[VIEW]">
+            <div class="cert-icon">🛡</div>
+            <div class="cert-title">Certificate name</div>
+            <div class="cert-issuer">Issuer · Year</div>
+            <a href="#" class="btn-ghost">View credential →</a>
+          </div>
+          <div class="cert-card" data-cursor-label="[VIEW]">
+            <div class="cert-icon">📜</div>
+            <div class="cert-title">Certificate name</div>
+            <div class="cert-issuer">Issuer · Year</div>
+            <a href="#" class="btn-ghost">View credential →</a>
+          </div>
+          <div class="cert-card" data-cursor-label="[VIEW]">
+            <div class="cert-icon">🏆</div>
+            <div class="cert-title">Certificate name</div>
+            <div class="cert-issuer">Issuer · Year</div>
+            <a href="#" class="btn-ghost">View credential →</a>
+          </div>
+        </div>
+        <div class="certs-nav">
+          <button class="cert-arrow" id="certLeft" aria-label="Scroll left">←</button>
+          <button class="cert-arrow" id="certRight" aria-label="Scroll right">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRAITS & LANGUAGES ===== -->
+  <section id="traits">
+    <div class="container">
+      <div class="traits-lang-grid">
+        <div class="reveal">
+          <div class="section-header">
+            <div class="terminal-header-line">[system://run -sec <span class="section-number">06</span>]</div>
+            <h2 class="section-title">./traits.conf</h2>
+          </div>
+          <div class="pill-chips">
+            <span class="pill">Problem solving</span>
+            <span class="pill">Logical thinking</span>
+            <span class="pill">Teamwork</span>
+            <span class="pill">Good communication</span>
+            <span class="pill">Calm under pressure</span>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="section-header">
+            <div class="terminal-header-line">[system://run -sec <span class="section-number">07</span>]</div>
+            <h2 class="section-title">./languages.conf</h2>
+          </div>
+          <div class="pill-chips">
+            <span class="pill teal">English</span>
+            <span class="pill teal">Tamil</span>
+          </div>
+        </div>
+      </div>
+      <!-- Terminal widget -->
+      <div class="terminal-widget reveal">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="terminal-dot r"></span>
+            <span class="terminal-dot y"></span>
+            <span class="terminal-dot g"></span>
+          </div>
+          <span class="terminal-title">guest@ranjith-v: ~</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-output" id="terminalOutput">
+            <div class="terminal-line"><span class="prompt">guest@rv:~$ </span>whoami</div>
+            <div class="terminal-line"><span class="response" id="whoamiResponse"></span></div>
+          </div>
+          <div class="terminal-input-wrap">
+            <span class="prompt-symbol">guest@rv:~$</span>
+            <input type="text" class="terminal-input" id="terminalInput" placeholder="type 'help' for commands..." autocomplete="off" spellcheck="false">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="terminal-header-line">[system://run -sec <span class="section-number">08</span>]</div>
+        <h2 class="section-title">./contact.sh</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal contact-info">
+          <div class="contact-line">
+            <span class="contact-label">mail</span>
+            <span class="contact-value"><a href="mailto:ranjkavi05@gmail.com">ranjkavi05@gmail.com</a></span>
+          </div>
+          <div class="contact-line">
+            <span class="contact-label">phone</span>
+            <span class="contact-value"><a href="tel:+919677475647">+91 96774 75647</a></span>
+          </div>
+          <div class="contact-line">
+            <span class="contact-label">based in</span>
+            <span class="contact-value">Pudukkottai, Tamil Nadu</span>
+          </div>
+          <div class="contact-line">
+            <span class="contact-label">linkedin</span>
+            <span class="contact-value"><a href="https://linkedin.com/in/ranjith-velaiah-33a1543b6" target="_blank" rel="noopener">linkedin.com/in/ranjith-velaiah</a></span>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="contact-btns">
+            <a href="mailto:ranjkavi05@gmail.com" class="btn-primary" data-cursor-label="[EMAIL]">✉ Send an email</a>
+            <a href="resume.pdf" download class="btn-outline" data-cursor-label="[PDF]">↓ Download resume</a>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input type="text" class="form-input" id="formName" placeholder="Name" required>
+            <input type="email" class="form-input" id="formEmail" placeholder="Email" required>
+            <textarea class="form-textarea" id="formMessage" placeholder="Message" required></textarea>
+            <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">Send message</button>
+            <div class="form-confirm" id="formConfirm">✓ Opening your email client…</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Ranjith V · Built with purpose.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
